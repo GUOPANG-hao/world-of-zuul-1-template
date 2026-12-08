@@ -83,7 +83,7 @@ src/cn/edu/whut/sept/zuul/     业务代码（19 个类）
   CommandHandler.java          命令处理接口
   *Command.java                9 个命令处理类
 test/cn/edu/whut/sept/zuul/    单元测试（14 个类，71 个用例）
-docs/                          课程要求、编码规范、软件过程记录、提交指南
+docs/                          课程要求、编码规范、开发笔记、软件过程记录
 pom.xml                        Maven 构建配置
 ```
 
@@ -118,16 +118,8 @@ javac -encoding UTF-8 -d out src/cn/edu/whut/sept/zuul/*.java
 java -Dfile.encoding=UTF-8 -cp out cn.edu.whut.sept.zuul.Main
 ```
 
-编码规范与提交信息规范见 [docs/编码规范.md](docs/编码规范.md)，
-个人软件过程记录见 [docs/个人软件过程记录.md](docs/个人软件过程记录.md)。
+编码规范见 [docs/编码规范.md](docs/编码规范.md)，
+开发时的一些想法和踩的坑记在 [docs/开发笔记.md](docs/开发笔记.md)，
+工时和提交情况见 [docs/个人软件过程记录.md](docs/个人软件过程记录.md)。
 
-**过程文档**
-
-- [docs/需求与任务清单.md](docs/需求与任务清单.md)：需求来源、验收标准与完成状态
-- [docs/设计决策记录.md](docs/设计决策记录.md)：命令模式、状态收口、浮点容差等 10 条设计取舍
-- [docs/缺陷与修复记录.md](docs/缺陷与修复记录.md)：开发期 6 处缺陷的发现方式与回归验证
-- [docs/测试记录.md](docs/测试记录.md)：测试策略、用例分布与执行结果
-- [docs/个人软件过程记录.md](docs/个人软件过程记录.md)：工作量估算、迭代记录与度量数据
-- [CHANGELOG.md](CHANGELOG.md)：版本变更历史
-
-任务与问题的推进情况记录在仓库的 Issues 中（按 README 五项任务各建一条，完成后关闭）。
+任务按 README 的五项各在 Issues 里建了一条，做完补结论再关闭。
