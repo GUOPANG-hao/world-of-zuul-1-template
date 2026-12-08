@@ -1,4 +1,4 @@
-# 启动游戏脚本（Windows PowerShell）
+﻿# 启动游戏脚本（Windows PowerShell）
 # 用法：
 #   pwsh -File scripts/run.ps1
 #   pwsh -File scripts/run.ps1 -JavaHome "C:\Program Files\Java\jdk-13.0.1"
