@@ -1,4 +1,4 @@
-# 本地构建与测试脚本（Windows PowerShell）
+﻿# 本地构建与测试脚本（Windows PowerShell）
 # 用法：
 #   pwsh -File scripts/test.ps1
 #   pwsh -File scripts/test.ps1 -JavaHome "C:\Program Files\Java\jdk-13.0.1"
