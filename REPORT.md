@@ -209,7 +209,7 @@ classDiagram
 ### 3.3 规范检查手段
 
 - 编译期检查：全部代码以 `javac -Xlint:all` 编译，当前零警告，说明没有未使用的导入、序列化、废弃 API 等问题。
-- 仓库内置了 `github/super-linter` 工作流（`.github/workflows/linter.yml`），推送到非 master 分支或发起 PR 时会自动检查代码风格。
+- 仓库保留了 `.github/workflows/linter.yml`（`github/super-linter`）。注意 fork 仓库的 Actions 默认关闭，需在仓库 `Actions` 页面手动启用后，推送到非 master 分支或发起 PR 才会自动检查风格；本次以本地 `javac -Xlint:all` 零告警作为主要依据。
 - 格式化与导入顺序由 IDE 统一，避免出现整文件重排导致的无效 diff。
 
 ## 四、设计改进：用命令模式替换 if-else 分派
