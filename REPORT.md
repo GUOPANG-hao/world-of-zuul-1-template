@@ -1,8 +1,8 @@
 # 《World of Zuul》样例工程分析、重构与功能扩充报告
 
 > 课程：软件工程实践一（个人软件过程）
-> 学号 / 姓名：________________
-> 仓库地址：https://github.com/________________/world-of-zuul-1-template
+> 学号 / 姓名：1024005147 / 郭昊
+> 仓库地址：https://github.com/GUOPANG-hao/world-of-zuul-1-template
 > 完成时间：2026 年 12 月
 
 ## 一、任务与完成情况概览
